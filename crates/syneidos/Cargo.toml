@@ -1,0 +1,9 @@
+[package]
+name = "syneidos"
+version = "0.0.1"
+edition = "2021"
+description = "Syneidos (συνειδός) — a personal knowledge system: universal information navigator, manager, and editor. Name reserved for the project's first release; development in progress."
+license = "MIT OR Apache-2.0"
+homepage = "https://syneidos.org"
+repository = "https://github.com/syneidos/syneidos"
+keywords = ["knowledge", "pkm", "notes", "graph", "browser"]

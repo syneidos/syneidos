@@ -1,0 +1,17 @@
+# Syneidos · συνειδός
+
+*"The one who knows with you."*
+
+Monorepo of the **Syneidos** personal knowledge system — a universal information navigator, manager, and editor over notes, files, web content, and media, connected by typed, directed links. Currently in design phase; the crate names below are reserved by the project.
+
+| Crate | Role |
+|---|---|
+| [`syneidos`](crates/syneidos) | the system itself |
+| [`eidoscope`](crates/eidoscope) | the navigation & rendering instrument |
+| [`eidb`](crates/eidb) | connected-graph storage — the *eide* database |
+
+Home: [syneidos.org](https://syneidos.org) · Say it *sin-EYE-dos* or *sin-AY-dos* — both are right.
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](crates/syneidos/LICENSE-APACHE) or [MIT license](crates/syneidos/LICENSE-MIT) at your option.

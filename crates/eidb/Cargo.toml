@@ -1,0 +1,9 @@
+[package]
+name = "eidb"
+version = "0.0.1"
+edition = "2021"
+description = "eidb — connected-graph storage of the Syneidos personal knowledge system: the eide database. Name reserved; development in progress."
+license = "MIT OR Apache-2.0"
+homepage = "https://syneidos.org"
+repository = "https://github.com/syneidos/syneidos"
+keywords = ["database", "graph", "storage", "knowledge", "pkm"]
