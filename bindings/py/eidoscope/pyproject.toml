@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eidoscope"
+version = "0.0.1"
+description = "The navigation and rendering instrument of the Syneidos personal knowledge system. Seed release: a text-mode eidoscope — renders an eide neighborhood as a navigable outline."
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+requires-python = ">=3.9"
+authors = [{ name = "Andrii Froloff" }]
+keywords = ["viewer", "navigation", "rendering", "knowledge", "graph"]
+dependencies = ["syneidos>=0.0.1"]
+
+[project.urls]
+Homepage = "https://syneidos.org"
+Repository = "https://github.com/syneidos/syneidos"
+
+[tool.hatch.build.targets.wheel]
+packages = ["eidoscope"]

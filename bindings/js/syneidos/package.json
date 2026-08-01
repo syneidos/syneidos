@@ -1,0 +1,17 @@
+{
+  "name": "syneidos",
+  "version": "0.0.1",
+  "description": "Core data model of the Syneidos personal knowledge system: eide (entities preserved across versions and instances), nodes, typed directed edges, axes, situations — and the storage-backend treaty.",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js" },
+  "files": ["index.js", "README.md", "LICENSE-MIT", "LICENSE-APACHE"],
+  "keywords": ["knowledge", "pkm", "graph", "eidos", "typed-links"],
+  "license": "(MIT OR Apache-2.0)",
+  "homepage": "https://syneidos.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/syneidos/syneidos.git",
+    "directory": "bindings/js/syneidos"
+  }
+}

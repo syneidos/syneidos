@@ -1,0 +1,20 @@
+{
+  "name": "eidoscope",
+  "version": "0.0.1",
+  "description": "The navigation and rendering instrument of the Syneidos personal knowledge system. Seed release: a text-mode eidoscope — renders an eide neighborhood as a navigable outline.",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js" },
+  "files": ["index.js", "README.md", "LICENSE-MIT", "LICENSE-APACHE"],
+  "keywords": ["viewer", "navigation", "rendering", "knowledge", "graph"],
+  "license": "(MIT OR Apache-2.0)",
+  "homepage": "https://syneidos.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/syneidos/syneidos.git",
+    "directory": "bindings/js/eidoscope"
+  },
+  "dependencies": {
+    "syneidos": "^0.0.1"
+  }
+}

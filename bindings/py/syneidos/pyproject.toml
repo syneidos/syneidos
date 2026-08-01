@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "syneidos"
+version = "0.0.1"
+description = "Core data model of the Syneidos personal knowledge system: eide, nodes, typed directed edges, axes, situations — and the storage-backend treaty."
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+requires-python = ">=3.9"
+authors = [{ name = "Andrii Froloff" }]
+keywords = ["knowledge", "pkm", "graph", "eidos", "typed-links"]
+
+[project.urls]
+Homepage = "https://syneidos.org"
+Repository = "https://github.com/syneidos/syneidos"
+
+[tool.hatch.build.targets.wheel]
+packages = ["syneidos"]
