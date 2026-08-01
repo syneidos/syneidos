@@ -8,8 +8,8 @@ Monorepo of the **Syneidos** personal knowledge system — a universal informati
 |---|---|
 | [`syneidos`](crates/syneidos) | the system itself |
 | [`eidoscope`](crates/eidoscope) | the navigation & rendering instrument |
-| [`eidoteka`](crates/eidoteka) | the storage infrastructure — the repository of *eide* |
-| [`eidb`](crates/eidb) | connected-graph storage — the *eide* database |
+| [`eidoteka`](crates/eidoteka) | the storage backend — the repository of *eide*: ground truth, persistence, cache, queries |
+| [`eidb`](crates/eidb) | parked — role absorbed into eidoteka; name held for a possible future native engine |
 
 Home: [syneidos.org](https://syneidos.org) · Say it *sin-EYE-dos* or *sin-AY-dos* — both are right.
 

@@ -4,14 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "eidoteka"
-version = "0.0.1"
-description = "The storage infrastructure of the Syneidos personal knowledge system — the repository of eide. Seed release: a Teka facade over any backend that signs the storage treaty."
+version = "0.0.2"
+description = "The storage backend of the Syneidos personal knowledge system — the repository of eide: ground truth, long-term persistence, caching, and queries, over any backend that signs the storage treaty."
 readme = "README.md"
 license = "MIT OR Apache-2.0"
 requires-python = ">=3.9"
 authors = [{ name = "Andrii Froloff" }]
 keywords = ["storage", "knowledge", "graph", "vault", "pkm"]
-dependencies = ["syneidos>=0.0.1", "eidb>=0.0.1"]
+dependencies = ["syneidos>=0.0.1"]
 
 [project.urls]
 Homepage = "https://eidoteka.org"

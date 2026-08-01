@@ -1,10 +1,10 @@
 # eidb
 
-**Status: design phase — name reserved by the [Syneidos](https://crates.io/crates/syneidos) project (July 2026). This release is intentionally empty; the Rust implementation arrives as `0.1.0`.**
+**Crate name held by the [Syneidos](https://syneidos.org) project.**
 
-**eidb** ("eide database") is the connected-graph storage layer of the Syneidos personal knowledge system. It stores **eide** — entities preserved in their identity across versions, variants, and instances — and the typed, directed links between them, projected from plain markdown-compatible files that remain the source of truth.
+The eide-database role originally reserved under this name has been **absorbed into [eidoteka](https://crates.io/crates/eidoteka)** — the storage backend of the system, which manages ground truth, long-term persistence, caching, and queries as one layer. This crate name is retained for a possible future native storage engine.
 
-Development continues at [github.com/syneidos](https://github.com/syneidos) and [syneidos.org](https://syneidos.org).
+Development: [github.com/syneidos/syneidos](https://github.com/syneidos/syneidos)
 
 ## License
 

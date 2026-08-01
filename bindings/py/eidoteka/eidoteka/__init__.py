@@ -1,16 +1,47 @@
-"""eidoteka — the storage infrastructure of the Syneidos personal knowledge
+"""eidoteka — the storage backend of the Syneidos personal knowledge
 system: the repository of eide (εἰδοθήκη). Casually: your teka.
 
-Seed release: a facade over any backend signing the storage treaty
-(κατὰ συνθήκην). The full multi-backend store lands with 0.1.0.
+Eidoteka manages everything storage: the ground truth, long-term
+persistence, quick caching and indexes, and the query traffic between
+stores and instruments. Any backend that signs the storage treaty
+(κατὰ συνθήκην) can serve it. The full multi-backend store lands with 0.1.0.
 """
 
 from typing import Iterable, Optional, Union
 
-from eidb import MemoryBackend
 from syneidos import Axis, Edge, Eidos, TekaBackend
 
-VERSION = "0.0.1"
+VERSION = "0.0.2"
+
+
+class MemoryBackend:
+    """In-memory reference backend. Any object with this shape signs the treaty
+    (see ``syneidos.TekaBackend``)."""
+
+    def __init__(self) -> None:
+        self._eide: dict[str, Eidos] = {}
+        self._edges: list[Edge] = []
+
+    def put_eidos(self, eidos: Eidos) -> None:
+        self._eide[eidos.id] = eidos
+
+    def get_eidos(self, id: str) -> Optional[Eidos]:
+        return self._eide.get(id)
+
+    def put_edge(self, edge: Edge) -> None:
+        self._edges.append(edge)
+
+    def neighbors(self, id: str, axis: Optional[str] = None) -> Iterable[Edge]:
+        """Edges touching ``id``, optionally filtered by axis name."""
+        return [
+            e
+            for e in self._edges
+            if (e.from_id == id or e.to_id == id)
+            and (axis is None or e.axis.name == axis)
+        ]
+
+    def eide(self) -> Iterable[Eidos]:
+        return self._eide.values()
 
 
 class Teka:
@@ -55,4 +86,4 @@ class Teka:
         return self.backend.eide()
 
 
-__all__ = ["VERSION", "Teka"]
+__all__ = ["VERSION", "Teka", "MemoryBackend"]

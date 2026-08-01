@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "syneidos"
-version = "0.0.1"
+version = "0.0.2"
 description = "Core data model of the Syneidos personal knowledge system: eide, nodes, typed directed edges, axes, situations — and the storage-backend treaty."
 readme = "README.md"
 license = "MIT OR Apache-2.0"

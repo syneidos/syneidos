@@ -1,8 +1,8 @@
 # eidoteka
 
-The storage infrastructure of the **[Syneidos](https://syneidos.org)** personal knowledge system — the repository of *eide* (εἰδοθήκη, on the pattern of βιβλιοθήκη). Casually: *your teka*.
+The storage backend of the **[Syneidos](https://syneidos.org)** personal knowledge system — the repository of *eide* (εἰδοθήκη, on the pattern of βιβλιοθήκη). Casually: *your teka*.
 
-This seed release (0.0.x) ships `Teka` — the store facade over any backend that signs the storage treaty defined in [syneidos](https://www.npmjs.com/package/syneidos) (κατὰ συνθήκην, "by convention"). It defaults to [eidb](https://www.npmjs.com/package/eidb)'s `MemoryBackend`; the full multi-backend store — syntext files, databases, media, documents — lands with 0.1.0.
+Eidoteka manages everything storage: the ground truth, long-term persistence, quick caching and indexes, and the query traffic between stores and instruments. This seed release (0.0.x) ships `Teka` — the store facade — and `MemoryBackend`, an in-memory reference implementation of the storage treaty defined in [syneidos](https://www.npmjs.com/package/syneidos) (κατὰ συνθήκην, "by convention"). The full multi-backend store — syntext files, databases, media, documents — lands with 0.1.0.
 
 ```js
 import { Teka } from "eidoteka";

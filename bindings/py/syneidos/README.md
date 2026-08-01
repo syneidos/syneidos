@@ -2,7 +2,7 @@
 
 Core data model of the **[Syneidos](https://syneidos.org)** personal knowledge system — *"the one who knows with you."*
 
-This seed release (0.0.x) ships the system's vocabulary as working types: `Eidos` (an entity in its identity across versions, variants, and instances), `Node`, typed directed `Edge`s along `Axis`es (axial or lateral, per the syntext orientation test), n-ary `Situation` hubs, and the `TekaBackend` protocol — the storage-backend treaty that [eidb](https://pypi.org/project/eidb/) implements and [eidoteka](https://pypi.org/project/eidoteka/) orchestrates. The full engine (Rust core) lands with 0.1.0.
+This seed release (0.0.x) ships the system's vocabulary as working types: `Eidos` (an entity in its identity across versions, variants, and instances), `Node`, typed directed `Edge`s along `Axis`es (axial or lateral, per the syntext orientation test), n-ary `Situation` hubs, and the `TekaBackend` protocol — the storage-backend treaty that [eidoteka](https://pypi.org/project/eidoteka/) and its backends implement. The full engine (Rust core) lands with 0.1.0.
 
 ```python
 from syneidos import Eidos, Edge, Axis

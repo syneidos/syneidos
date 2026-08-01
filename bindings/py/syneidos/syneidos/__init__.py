@@ -6,7 +6,7 @@ https://syneidos.org · seed release; the full engine lands with 0.1.0.
 from dataclasses import dataclass, field
 from typing import Any, Iterable, Literal, Optional, Protocol, runtime_checkable
 
-VERSION = "0.0.1"
+VERSION = "0.0.2"
 
 #: One-sentence definitions of the system vocabulary, machine-readable.
 VOCABULARY: dict[str, str] = {
@@ -20,8 +20,10 @@ VOCABULARY: dict[str, str] = {
         "plain readable files first, database second."
     ),
     "eidoscope": "The navigation and rendering instrument — one viewer for every kind of eidos.",
-    "eidb": "The eide database: storage backends beyond plain text.",
-    "eidoteka": "The repository of eide — one person's whole connected store.",
+    "eidoteka": (
+        "The repository of eide — one person's whole connected store: "
+        "ground truth, long-term storage, quick cache, and queries."
+    ),
 }
 
 #: Axis orientation, per the syntext orientation test: axial = directed,

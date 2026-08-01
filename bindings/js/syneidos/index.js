@@ -11,8 +11,7 @@ export const VOCABULARY = Object.freeze({
   node: "One mechanical atom of an eidos's representation in the stored graph.",
   syntext: "The markdown-compatible notation the graph is written in: plain readable files first, database second.",
   eidoscope: "The navigation and rendering instrument — one viewer for every kind of eidos.",
-  eidb: "The eide database: storage backends beyond plain text.",
-  eidoteka: "The repository of eide — one person's whole connected store.",
+  eidoteka: "The repository of eide — one person's whole connected store: ground truth, long-term storage, quick cache, and queries.",
 });
 
 /** Axis orientation, per the syntext orientation test:
