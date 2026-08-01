@@ -1,0 +1,9 @@
+[package]
+name = "eidoteka"
+version = "0.0.1"
+edition = "2021"
+description = "eidoteka (εἰδοθήκη) — the storage infrastructure of the Syneidos personal knowledge system: one person's connected store of eide across files, databases, media, and documents. Name reserved; development in progress."
+license = "MIT OR Apache-2.0"
+homepage = "https://syneidos.org"
+repository = "https://github.com/syneidos/syneidos"
+keywords = ["storage", "knowledge", "graph", "vault", "pkm"]
